@@ -1,0 +1,301 @@
+customer_id,customer_name,city,delivery_zone,customer_segment,signup_date,acquisition_channel,loyalty_points
+C00001,Customer 001,Bengaluru,North,New,2025-06-22,Paid Search,2001
+C00002,Customer 002,Hyderabad,East,Regular,2026-04-24,Paid Search,2453
+C00003,Customer 003,Mumbai,North,Premium,2025-03-13,App Campaign,591
+C00004,Customer 004,Delhi,East,New,2025-03-20,Social,2461
+C00005,Customer 005,Pune,South,Loyal,2025-09-29,Social,2918
+C00006,Customer 006,Chennai,East,Regular,2026-03-01,App Campaign,155
+C00007,Customer 007,Bengaluru,North,Premium,2025-10-31,Paid Search,1210
+C00008,Customer 008,Hyderabad,Central,,2026-01-26,Social,683
+C00009,Customer 009,Mumbai,North,Regular,2025-01-04,Paid Search,1038
+C00010,Customer 010,Delhi,East,Premium,2025-04-02,App Campaign,2063
+C00011,Customer 011,Pune,East,Regular,2025-03-10,Organic,822
+C00012,Customer 012,Chennai,West,Loyal,2025-07-04,Referral,1354
+C00013,Customer 013,Bengaluru,North,Regular,2025-05-24,Paid Search,1125
+C00014,Customer 014,Hyderabad,South,Regular,2025-09-20,Referral,2617
+C00015,Customer 015,Mumbai,West,New,2026-02-26,Organic,2922
+C00016,Customer 016,Delhi,Central,Regular,2026-03-29,Organic,2609
+C00017,Customer 017,Pune,East,Regular,2025-04-09,Organic,548
+C00018,Customer 018,Chennai,West,New,2025-01-01,Referral,2426
+C00019,Customer 019,Bengaluru,West,New,2025-01-30,App Campaign,735
+C00020,Customer 020,Hyderabad,East,New,2026-03-24,Referral,2051
+C00021,Customer 021,Mumbai,West,Premium,2025-06-14,Organic,279
+C00022,Customer 022,Delhi,Central,Regular,2025-01-29,App Campaign,743
+C00023,Customer 023,Pune,East,Premium,2025-08-06,,901
+C00024,Customer 024,Chennai,East,Regular,2025-05-30,App Campaign,1131
+C00025,Customer 025,Bengaluru,South,Regular,2025-06-02,Organic,338
+C00026,Customer 026,Hyderabad,West,Regular,2025-01-02,Organic,20
+C00027,Customer 027,Mumbai,West,Loyal,2025-11-04,Organic,2144
+C00028,Customer 028,Delhi,North,Regular,2026-04-30,Social,2073
+C00029,Customer 029,Pune,West,Loyal,2025-11-27,App Campaign,941
+C00030,Customer 030,Chennai,West,Regular,2026-04-26,App Campaign,219
+C00031,Customer 031,Bengaluru,North,New,2025-12-29,Referral,1019
+C00032,Customer 032,Hyderabad,East,Regular,2025-08-05,App Campaign,1075
+C00033,Customer 033,Mumbai,East,New,2025-06-21,App Campaign,451
+C00034,Customer 034,Delhi,North,Regular,2025-12-21,Referral,27
+C00035,Customer 035,Pune,North,Regular,2026-04-29,Referral,1872
+C00036,Customer 036,Chennai,Central,Loyal,2025-01-26,Paid Search,161
+C00037,Customer 037,Bengaluru,South,Premium,2026-03-30,Referral,567
+C00038,Customer 038,Hyderabad,West,New,2025-10-05,Social,2286
+C00039,Customer 039,Mumbai,North,Loyal,2025-11-13,Referral,2457
+C00040,Customer 040,Delhi,North,Loyal,2025-06-24,Organic,842
+C00041,Customer 041,Pune,West,Loyal,2026-03-09,Social,2566
+C00042,Customer 042,Bengaluru ,South,Regular,2025-10-03,Organic,1820
+C00043,Customer 043,Bengaluru,Central,Regular,2025-05-26,Social,2454
+C00044,Customer 044,Hyderabad,East,Premium,2025-06-03,Social,1105
+C00045,Customer 045,Mumbai,East,Regular,2025-12-28,Referral,1636
+C00046,Customer 046,Delhi,South,Loyal,2025-11-29,Paid Search,1544
+C00047,Customer 047,Pune,West,Regular,2025-10-03,Social,2659
+C00048,Customer 048,Chennai,Central,Loyal,2025-08-28,Social,2893
+C00049,Customer 049,Bengaluru,West,Regular,2025-01-17,App Campaign,2765
+C00050,Customer 050,Hyderabad,North,Loyal,2025-09-04,Organic,1051
+C00051,Customer 051,Mumbai,East,Regular,2026-02-21,Social,1093
+C00052,Customer 052,Delhi,South,Regular,2025-09-03,Organic,1113
+C00053,Customer 053,Pune,East,Regular,2025-12-29,App Campaign,2435
+C00054,Customer 054,Chennai,East,Loyal,2025-06-24,Social,2688
+C00055,Customer 055,Bengaluru,West,New,2026-01-03,App Campaign,2155
+C00056,Customer 056,Hyderabad,East,Regular,2025-09-12,Referral,1252
+C00057,Customer 057,Mumbai,East,Loyal,2025-09-09,App Campaign,1312
+C00058,Customer 058,Delhi,South,Regular,2025-12-26,Paid Search,2375
+c00059,Customer 059,Pune,Central,Regular,2026-04-02,Social,1985
+C00060,Customer 060,Chennai,Central,Regular,2025-11-13,Social,2472
+C00061,Customer 061,Bengaluru,Central,Regular,2025-08-01,App Campaign,2439
+C00062,Customer 062,Hyderabad,East,Loyal,2025-03-09,Organic,645
+C00063,Customer 063,Mumbai,Central,Regular,2025-09-08,App Campaign,1700
+C00064,Customer 064,Delhi,Central,Regular,2025-11-27,Organic,718
+C00065,Customer 065,Pune,North,Premium,2025-05-27,App Campaign,769
+C00066,Customer 066,Chennai,East,Regular,2025-04-10,Paid Search,2310
+C00067,Customer 067,Bengaluru,North,Regular,2025-07-25,App Campaign,1575
+C00068,Customer 068,Hyderabad,South,Loyal,2025-11-21,Social,2106
+C00069,Customer 069,Mumbai,East,Premium,2025-10-16,Paid Search,1097
+C00070,Customer 070,Delhi,South,Loyal,2026-01-06,Referral,1079
+C00071,Customer 071,Pune,South,Regular,2025-09-19,Social,1046
+C00072,Customer 072,Chennai,North,Regular,2025-11-18,Paid Search,694
+C00073,Customer 073,Bengaluru,West,Regular,2025-10-28,Paid Search,442
+C00074,Customer 074,Hyderabad,North,Premium,2026-01-31,Social,613
+C00075,Customer 075,Mumbai,East,New,2026-01-13,Referral,2559
+C00076,Customer 076,Delhi,Central,Loyal,2025-07-24,App Campaign,unknown
+C00077,Customer 077,Pune,South,Regular,2026-04-26,Referral,1782
+C00078,Customer 078,Chennai,East,New,2026-05-11,Referral,2134
+C00079,Customer 079,Bengaluru,North,Loyal,2025-09-18,Referral,1874
+C00080,Customer 080,Hyderabad,North,Loyal,2026-03-20,Social,972
+C00081,Customer 081,Mumbai,Central,New,2025-10-05,App Campaign,1044
+C00082,Customer 082,Delhi,Central,Regular,2025-09-23,Referral,507
+C00083,Customer 083,Pune,North,New,2025-11-03,Organic,396
+C00084,Customer 084,Chennai,Central,Loyal,2025-06-01,Paid Search,2109
+C00085,Customer 085,Bengaluru,East,Premium,2025-02-26,Social,336
+C00086,Customer 086,Hyderabad,West,Regular,2026-04-13,Social,1398
+C00087,Customer 087,Mumbai,Central,Regular,2026-05-14,Social,2288
+C00088,Customer 088,Delhi,East,New,2025-10-16,Referral,1781
+C00089,Customer 089,Pune,South,New,2026-01-29,Organic,565
+C00090,Customer 090,Chennai,South,New,2025-03-14,Social,1036
+C00091,Customer 091,Bengaluru,West,Loyal,2025-11-29,Paid Search,451
+C00092,Customer 092,Hyderabad,South,Regular,2025-07-25,Referral,875
+C00093,Customer 093,Mumbai,Central,Regular,2026-04-10,App Campaign,17
+C00094,Customer 094,Delhi,West,Regular,2025-03-01,Social,1012
+C00095,Customer 095,Pune,West,Regular,2025-05-18,App Campaign,744
+C00096,Customer 096,Chennai,North,Regular,2025-09-02,Paid Search,1573
+C00097,Customer 097,Bengaluru,South,Regular,2025-07-02,Social,1969
+C00098,Customer 098,Hyderabad,East,Regular,2025-05-12,Paid Search,1929
+C00099,Customer 099,Mumbai,Central,Premium,2026-01-17,Social,17
+C00100,Customer 100,Delhi,Central,Premium,2025-03-19,Organic,68
+C00101,Customer 101,Pune,Central,Regular,2025-06-20,Paid Search,118
+C00102,Customer 102,Chennai,East,Regular,2026-01-15,Referral,134
+C00103,Customer 103,Bengaluru,East,Regular,2025-01-18,Paid Search,440
+C00104,Customer 104,Hyderabad,West,Regular,2025-06-06,Social,1385
+C00105,Customer 105,Mumbai,South,Premium,2025-03-23,Paid Search,614
+C00106,Customer 106,Delhi,East,Regular,2026-04-24,Organic,2382
+C00107,Customer 107,Pune,South,Regular,2025-03-28,Referral,1103
+C00108,Customer 108,Chennai,Central,Premium,2025-12-11,Social,1410
+C00109,Customer 109,Bengaluru,North,Loyal,2026-01-24,App Campaign,1053
+C00110,Customer 110,Hyderabad,South,New,2025-07-12,App Campaign,2882
+C00111,Customer 111,Mumbai,East,Regular,2026-04-07,App Campaign,2636
+C00112,Customer 112,Delhi,North,Loyal,2025-05-27,App Campaign,591
+C00113,Customer 113,Pune,Central,Regular,2025-03-01,Referral,2657
+C00114,Customer 114,Chennai,West,Regular,2025-03-12,Paid Search,1444
+C00115,Customer 115,Bengaluru,North,Regular,2026-05-01,App Campaign,2110
+C00116,Customer 116,Hyderabad,Central,Loyal,2025-06-25,Paid Search,2877
+C00117,Customer 117,Mumbai,South,Regular,2025-06-22,Referral,2022
+C00118,Customer 118,Delhi,Central,New,2025-10-05,Paid Search,2590
+C00119,Customer 119,Pune,East,Regular,2026-03-29,Social,2166
+C00120,Customer 120,Chennai,Central,Loyal,2025-01-08,Paid Search,317
+C00121,Customer 121,Bengaluru,North,New,2025-10-08,Paid Search,608
+C00122,Customer 122,Hyderabad,North,Regular,2025-10-14,App Campaign,1381
+C00123,Customer 123,Mumbai,East,Regular,2025-11-20,Paid Search,572
+C00124,Customer 124,Delhi,West,Regular,2025-04-17,Paid Search,787
+C00125,Customer 125,Pune,East,Loyal,2025-07-21,Social,1799
+C00126,Customer 126,Chennai,South,New,2025-03-24,Paid Search,957
+C00127,Customer 127,Bengaluru,North,Premium,2025-05-18,Paid Search,798
+C00128,Customer 128,Hyderabad,East,Loyal,2025-03-18,Social,2830
+C00129,Customer 129,Mumbai,East,Loyal,2025-02-07,Social,2632
+C00130,Customer 130,Delhi,Central,Regular,2025-05-25,Referral,1674
+C00131,Customer 131,Pune,South,Regular,2025-02-27,App Campaign,2875
+C00132,Customer 132,Chennai,Central,Regular,2025-11-01,Organic,1377
+C00133,Customer 133,Bengaluru,Central,New,2025-06-01,Social,1836
+C00134,Customer 134,Hyderabad,North,Regular,2025-05-10,App Campaign,941
+C00135,Customer 135,Mumbai,East,Regular,2025-08-01,Paid Search,922
+C00136,Customer 136,Delhi,East,Loyal,2025-12-02,Referral,2541
+C00137,Customer 137,Pune,West,New,2025-11-13,App Campaign,272
+C00138,Customer 138,Chennai,East,New,2025-09-06,Paid Search,1548
+C00139,Customer 139,Bengaluru,North,Loyal,2025-03-17,Referral,1168
+C00140,Customer 140,Hyderabad,South,Premium,2025-06-27,Paid Search,2806
+C00141,Customer 141,Mumbai,North,Regular,2025-08-21,Social,2158
+C00142,Customer 142,Delhi,North,Loyal,2026-04-26,Social,2417
+C00143,Customer 143,Pune,East,Loyal,2026-03-20,Referral,1969
+C00144,Customer 144,Chennai,Central,Loyal,2026-04-13,Referral,2773
+C00145,Customer 145,Bengaluru,South,Loyal,2025-06-13,Organic,1983
+C00146,Customer 146,Hyderabad,South,Regular,2025-04-12,Referral,223
+C00147,Customer 147,Mumbai,South,Loyal,2025-05-17,Paid Search,1862
+C00148,Customer 148,Delhi,North,Loyal,2025-08-22,Referral,1320
+C00149,Customer 149,Pune,North,Premium,2025-03-26,Organic,2604
+C00150,Customer 150,Chennai,East,Premium,2025-10-07,Social,2448
+C00151,Customer 151,Bengaluru,South,Loyal,2026-03-24,Paid Search,1759
+C00152,Customer 152,Hyderabad,West,Premium,2025-06-23,Paid Search,1326
+C00153,Customer 153,Mumbai,South,New,2025-04-08,Organic,1874
+C00154,Customer 154,Delhi,West,New,2025-07-04,App Campaign,2757
+C00155,Customer 155,Pune,East,Regular,2025-03-17,App Campaign,524
+C00156,Customer 156,Chennai,Central,New,2026-04-25,App Campaign,1332
+C00157,Customer 157,Bengaluru,West,Regular,2025-02-13,App Campaign,2885
+C00158,Customer 158,Hyderabad,East,Regular,2025-10-24,App Campaign,2287
+C00159,Customer 159,Mumbai,East,Loyal,2026-01-28,Organic,1684
+C00160,Customer 160,Delhi,Central,New,2026-04-13,Referral,181
+C00161,Customer 161,Pune,West,Loyal,2025-12-22,Social,1866
+C00162,Customer 162,Chennai,Central,New,2025-06-23,Referral,2218
+C00163,Customer 163,Bengaluru,West,Premium,2026-04-19,App Campaign,700
+C00164,Customer 164,Hyderabad,East,Regular,2025-11-20,Social,1304
+C00165,Customer 165,Mumbai,North,Regular,2025-10-10,Social,2758
+C00166,Customer 166,Delhi,North,Regular,2025-10-01,Social,2831
+C00167,Customer 167,Pune,South,Loyal,2025-02-24,App Campaign,951
+C00168,Customer 168,Chennai,West,Loyal,2026-02-01,Referral,2207
+C00169,Customer 169,Bengaluru,North,Loyal,2025-03-27,App Campaign,1895
+C00170,Customer 170,Hyderabad,East,New,2025-04-20,Referral,2316
+C00171,Customer 171,Mumbai,North,Regular,2025-09-11,Paid Search,1050
+C00172,Customer 172,Delhi,East,Regular,2025-01-19,Organic,2027
+C00173,Customer 173,Pune,East,Regular,2026-02-09,Social,1195
+C00174,Customer 174,Chennai,East,Premium,2026-02-10,App Campaign,2982
+C00175,Customer 175,Bengaluru,North,Loyal,2025-03-28,Paid Search,2113
+C00176,Customer 176,Hyderabad,West,Loyal,2026-03-22,Organic,235
+C00177,Customer 177,Mumbai,South,Regular,2025-09-28,Organic,1036
+C00178,Customer 178,Delhi,West,Regular,2025-01-23,App Campaign,2172
+C00179,Customer 179,Pune,South,Regular,2025-11-21,Organic,1994
+C00180,Customer 180,Chennai,Central,Regular,2026-03-16,Paid Search,2635
+C00181,Customer 181,Bengaluru,West,Loyal,2025-07-13,Paid Search,534
+C00182,Customer 182,Hyderabad,West,Regular,2025-08-28,Social,296
+C00183,Customer 183,Mumbai,East,Loyal,2025-03-27,App Campaign,2521
+C00184,Customer 184,Delhi,South,Regular,2025-02-07,Organic,1582
+C00185,Customer 185,Pune,East,Loyal,2025-01-09,Organic,475
+C00186,Customer 186,Chennai,North,New,2025-05-06,Paid Search,970
+C00187,Customer 187,Bengaluru,North,Premium,2025-12-09,App Campaign,1178
+C00188,Customer 188,Hyderabad,West,New,2025-03-26,Paid Search,1861
+C00189,Customer 189,Mumbai,North,Regular,2025-02-28,Paid Search,2601
+C00190,Customer 190,Delhi,West,Loyal,2025-09-19,Social,627
+C00191,Customer 191,Pune,East,Regular,2026-01-24,Referral,1736
+C00192,Customer 192,Chennai,East,New,2026-05-13,Organic,1218
+C00193,Customer 193,Bengaluru,Central,New,2026-01-02,Paid Search,2184
+C00194,Customer 194,Hyderabad,East,Regular,2025-07-17,App Campaign,1788
+C00195,Customer 195,Mumbai,East,Regular,2025-09-11,Organic,917
+C00196,Customer 196,Delhi,Central,Premium,2025-12-11,App Campaign,403
+C00197,Customer 197,Pune,West,Loyal,2025-07-23,Social,1552
+C00198,Customer 198,Chennai,North,Regular,2025-05-31,Referral,2236
+C00199,Customer 199,Bengaluru,East,Loyal,2026-04-04,Organic,66
+C00200,Customer 200,Hyderabad,West,Regular,2025-03-08,Organic,425
+C00201,Customer 201,Mumbai,North,Regular,2026-01-08,Organic,1999
+C00202,Customer 202,Delhi,West,Loyal,2026-05-05,Paid Search,39
+C00203,Customer 203,Pune,North,Premium,2025-12-21,Organic,2296
+C00204,Customer 204,Chennai,North,New,2026-03-19,Paid Search,1676
+C00205,Customer 205,Bengaluru,East,Regular,2025-10-12,Paid Search,1157
+C00206,Customer 206,Hyderabad,East,Loyal,2025-02-19,Social,1501
+C00207,Customer 207,Mumbai,West,Regular,2025-05-05,Organic,1313
+C00208,Customer 208,Delhi,Central,Regular,2025-05-06,App Campaign,1525
+C00209,Customer 209,Pune,Central,New,2025-08-17,Organic,2518
+C00210,Customer 210,Chennai,East,Loyal,2025-09-29,Social,826
+C00211,Customer 211,Bengaluru,West,New,2025-01-19,Organic,212
+C00212,Customer 212,Hyderabad,North,Loyal,2026-01-08,Social,2082
+C00213,Customer 213,Mumbai,Central,New,2025-12-17,Referral,2570
+C00214,Customer 214,Delhi,Central,Regular,2025-06-03,App Campaign,2685
+C00215,Customer 215,Pune,Central,Premium,2026-02-16,Referral,2268
+C00216,Customer 216,Chennai,Central,New,2025-01-26,Social,2416
+C00217,Customer 217,Bengaluru,North,Loyal,2025-01-05,App Campaign,125
+C00218,Customer 218,Hyderabad,South,Regular,2025-05-15,Referral,2196
+C00219,Customer 219,Mumbai,Central,Loyal,2025-02-26,Referral,816
+C00220,Customer 220,Delhi,South,Regular,2025-10-10,Organic,0
+C00221,Customer 221,Pune,West,Regular,2025-02-20,Social,1736
+C00222,Customer 222,Chennai,East,Loyal,2026-03-07,Referral,2553
+C00223,Customer 223,Bengaluru,Central,New,2025-03-22,Referral,2712
+C00224,Customer 224,Hyderabad,North,Regular,2025-01-10,Social,296
+C00225,Customer 225,Mumbai,East,Premium,2026-05-12,App Campaign,1678
+C00226,Customer 226,Delhi,South,Regular,2025-12-22,Referral,2668
+C00227,Customer 227,Pune,North,Regular,2025-08-04,Referral,1832
+C00228,Customer 228,Chennai,North,Premium,2025-11-01,Referral,1195
+C00229,Customer 229,Bengaluru,North,Loyal,2025-03-21,Paid Search,2894
+C00230,Customer 230,Hyderabad,East,Premium,2025-06-15,Social,1905
+C00231,Customer 231,Mumbai,West,Regular,2026-02-15,Organic,2630
+C00232,Customer 232,Delhi,Central,Loyal,2025-08-21,App Campaign,411
+C00233,Customer 233,Pune,East,New,2025-06-19,Organic,693
+C00234,Customer 234,Chennai,South,Premium,2025-01-20,Referral,131
+C00235,Customer 235,Bengaluru,South,Regular,2025-07-19,Referral,2041
+C00236,Customer 236,Hyderabad,South,Regular,2025-09-02,App Campaign,1746
+C00237,Customer 237,Mumbai,North,Regular,2025-06-05,Organic,2219
+C00238,Customer 238,Delhi,Central,Regular,2026-01-20,Social,1339
+C00239,Customer 239,Pune,North,Premium,2026-01-01,Paid Search,2648
+C00240,Customer 240,Chennai,East,Loyal,2025-06-06,Referral,970
+C00241,Customer 241,Bengaluru,West,Regular,2025-10-21,App Campaign,1784
+C00242,Customer 242,Hyderabad,East,New,2025-10-08,Paid Search,1850
+C00243,Customer 243,Mumbai,South,Loyal,2025-01-04,App Campaign,1555
+C00244,Customer 244,Delhi,West,Loyal,2025-12-03,Organic,2158
+C00245,Customer 245,Pune,East,Premium,2026-02-21,Referral,1781
+C00246,Customer 246,Chennai,Central,Regular,2025-02-28,Social,766
+C00247,Customer 247,Bengaluru,East,Regular,2025-04-09,Social,907
+C00248,Customer 248,Hyderabad,South,Loyal,2025-07-29,App Campaign,2477
+C00249,Customer 249,Mumbai,South,New,2026-04-01,Organic,506
+C00250,Customer 250,Delhi,West,Regular,2025-05-26,Social,1429
+C00251,Customer 251,Pune,West,Regular,2025-11-17,Referral,835
+C00252,Customer 252,Chennai,West,Loyal,2025-04-27,Organic,2946
+C00253,Customer 253,Bengaluru,North,Premium,2026-04-03,Referral,116
+C00254,Customer 254,Hyderabad,East,New,2025-10-26,App Campaign,1943
+C00255,Customer 255,Mumbai,South,Loyal,2025-11-19,Organic,664
+C00256,Customer 256,Delhi,North,Regular,2025-01-23,Referral,2676
+C00257,Customer 257,Pune,East,New,2025-11-28,Paid Search,144
+C00258,Customer 258,Chennai,East,Regular,2025-09-14,Paid Search,575
+C00259,Customer 259,Bengaluru,South,Loyal,2026-03-06,Organic,31
+C00260,Customer 260,Hyderabad,South,Regular,2025-12-28,Referral,1370
+C00261,Customer 261,Mumbai,East,Regular,2025-02-05,Referral,2380
+C00262,Customer 262,Delhi,South,Loyal,2025-04-18,Referral,63
+C00263,Customer 263,Pune,East,Regular,2025-03-19,Organic,1452
+C00264,Customer 264,Chennai,East,Premium,2025-01-18,Referral,1575
+C00265,Customer 265,Bengaluru,Central,Regular,2025-04-16,Paid Search,1531
+C00266,Customer 266,Hyderabad,West,New,2026-03-08,Organic,2446
+C00267,Customer 267,Mumbai,West,Regular,2025-08-23,Referral,1605
+C00268,Customer 268,Delhi,Central,Loyal,2026-03-03,Paid Search,2543
+C00269,Customer 269,Pune,North,Regular,2026-03-07,Referral,2212
+C00270,Customer 270,Chennai,East,Regular,2025-06-19,Paid Search,2440
+C00271,Customer 271,Bengaluru,Central,Regular,2025-05-26,Referral,1306
+C00272,Customer 272,Hyderabad,West,Loyal,2026-03-01,Social,1775
+C00273,Customer 273,Mumbai,North,Regular,2025-07-18,Paid Search,2558
+C00274,Customer 274,Delhi,North,Loyal,2025-04-24,Referral,2787
+C00275,Customer 275,Pune,Central,Regular,2025-03-31,Social,894
+C00276,Customer 276,Chennai,North,Loyal,2025-04-10,App Campaign,2009
+C00277,Customer 277,Bengaluru,Central,Loyal,2026-04-08,Organic,137
+C00278,Customer 278,Hyderabad,South,New,2025-12-22,Social,1579
+C00279,Customer 279,Mumbai,West,Premium,2025-02-10,App Campaign,2168
+C00280,Customer 280,Delhi,Central,Regular,2025-03-07,Social,564
+C00281,Customer 281,Pune,East,Regular,2025-05-17,Paid Search,2854
+C00282,Customer 282,Chennai,West,Regular,2025-06-28,Referral,2080
+C00283,Customer 283,Bengaluru,East,Loyal,2025-12-26,Social,2918
+C00284,Customer 284,Hyderabad,South,Regular,2025-11-21,App Campaign,2831
+C00285,Customer 285,Mumbai,North,Loyal,2025-12-23,App Campaign,2814
+C00286,Customer 286,Delhi,East,Regular,2025-05-11,Social,298
+C00287,Customer 287,Pune,North,Regular,2026-01-12,Organic,441
+C00288,Customer 288,Chennai,East,Regular,2025-01-04,Social,1101
+C00289,Customer 289,Bengaluru,South,New,2025-06-08,Referral,741
+C00290,Customer 290,Hyderabad,Central,New,2026-03-31,Organic,2535
+C00291,Customer 291,Mumbai,West,Loyal,2025-06-22,App Campaign,2687
+C00292,Customer 292,Delhi,Central,New,2025-06-12,Paid Search,1809
+C00293,Customer 293,Pune,South,Loyal,2025-07-03,Organic,2592
+C00294,Customer 294,Chennai,South,Premium,2025-05-13,Organic,1729
+C00295,Customer 295,Bengaluru,Central,Loyal,2025-12-12,Referral,2542
+C00296,Customer 296,Hyderabad,East,New,2025-09-17,Organic,1477
+C00297,Customer 297,Mumbai,West,Regular,2025-09-12,Organic,2717
+C00298,Customer 298,Delhi,North,Regular,2026-02-21,Social,33
+C00299,Customer 299,Pune,South,Regular,2025-11-23,Organic,2460
+C00300,Customer 300,Chennai,North,Regular,2025-07-28,Referral,1877
